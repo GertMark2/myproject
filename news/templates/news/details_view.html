@@ -1,0 +1,28 @@
+{% extends 'main/layout.html' %}
+
+{% block title %}
+    {{ article.title }}
+{% endblock %}
+
+{% block content %}
+<div class="features">
+    <div class="news-detail-card mx-auto p-4 position-relative">
+
+        <div class="d-flex justify-content-between align-items-start mb-3">
+            <h1 class="news-title">{{ article.title }}</h1>
+            <a href="{% url 'news-delete' article.id %}" class="btn btn-danger delete-btn">
+                Удалить
+            </a>
+        </div>
+
+        <p class="news-date">{{ article.date|date:"d M Y H:i" }}</p>
+
+        <div class="news-content mt-3">
+            <p>{{ article.full_text }}</p>
+        </div>
+
+        <a href="{% url 'news_home' %}" class="btn btn-outline-light mt-4">Назад к новостям</a>
+
+    </div>
+</div>
+{% endblock %}

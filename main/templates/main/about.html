@@ -1,0 +1,48 @@
+{% extends 'main/layout.html' %}
+{% load static %}
+
+
+{% block title %}
+Про нас
+{% endblock %}
+
+{% block content %}
+<div class="features">
+    <h1>Про нас</h1>
+
+    <p>
+        Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+    </p>
+
+    
+    <button id="aboutBtn" class="btn btn-danger mt-3">
+        Нажми!
+    </button>
+
+    <div id="aboutPopup" class="about-popup">
+        <div class="popup-content">
+            <p>
+                Мы — современная компания, ориентированная на качество,
+                развитие и технологичные решения.
+            </p>
+            <div class="popup-images">
+                <img src="{% static 'main/img/img1.jpg' %}" alt="company">
+                <img src="{% static 'main/img/img2.jpg' %}" alt="company">
+                <img src="{% static 'main/img/img3.jpg' %}" alt="company">
+            </div>
+
+            
+        </div>
+    </div>
+</div>
+
+<script>
+    const btn = document.getElementById('aboutBtn');
+    const popup = document.getElementById('aboutPopup');
+
+    btn.addEventListener('click', () => {
+        popup.classList.toggle('active');
+    });
+</script>
+{% endblock %}
+

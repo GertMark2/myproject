@@ -1,0 +1,39 @@
+{% extends 'main/layout.html' %}
+
+{% block title %}
+Контакты
+{% endblock %}
+
+{% block content %}
+<div class="features">
+    <h1 class="page-title">Свяжитесь с нами</h1>
+    <p class="page-subtitle">Здесь вы можете найти все способы связи с нашей компанией</p>
+
+    <div class="contact-cards d-flex justify-content-center gap-4 flex-wrap mt-4">
+        <div class="contact-card p-4 text-center">
+            <i class="fa-solid fa-envelope fa-2x mb-2"></i>
+            <h4>Email</h4>
+            <p>info@myproject.com</p>
+        </div>
+
+        <div class="contact-card p-4 text-center">
+            <i class="fa-solid fa-phone fa-2x mb-2"></i>
+            <h4>Телефон</h4>
+            <p>+7 (747) 999-99-99</p>
+        </div>
+
+        <div class="contact-card p-4 text-center">
+            <i class="fa-solid fa-location-dot fa-2x mb-2"></i>
+            <h4>Адрес</h4>
+            <p>г.Астана</p>
+        </div>
+    </div>
+    <form class="mt-5">
+        <h3>Отправьте нам сообщение</h3>
+        <input type="text" class="form-control mb-3" placeholder="Ваше имя">
+        <input type="email" class="form-control mb-3" placeholder="Ваш Email">
+        <textarea class="form-control mb-3" rows="4" placeholder="Сообщение"></textarea>
+        <button class="btn btn-warning w-100">Отправить</button>
+    </form>
+</div>
+{% endblock %}

@@ -1,0 +1,63 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}{% endblock %}</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'main/css/main.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <aside>
+        <img src="{% static 'main/img/11253.jpg' %}" alt="лого">
+        <span class="logo">MyProject</span>
+        <h3>Навигация</h3>
+
+        <ul>
+            <li>
+                <a href="{% url 'home' %}">
+                    <i class="fa-solid fa-house"></i> Главная
+                </a>
+            </li>
+
+            <li>
+                <a href="{% url 'about' %}">
+                    <i class="fa-solid fa-address-card"></i> Про нас
+                </a>
+            </li>
+
+            <li>
+                <a href="{% url 'news_home' %}">
+                    <i class="fa-solid fa-newspaper"></i> Новости
+                </a>
+            </li>
+
+            <li>
+                <a href="{% url 'contacts' %}">
+                    <i class="fa-solid fa-address-book"></i> Контакты
+                </a>
+            </li>
+
+            <li>
+                <a href="{% url 'create' %}">
+                    <button class="btn btn-info w-100">
+                        <i class="fas fa-plus-circle"></i> Добавить запись
+                    </button>
+                </a>
+            </li>
+        </ul>
+    </aside>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+</body>
+</html>

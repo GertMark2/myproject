@@ -1,0 +1,31 @@
+{% extends 'main/layout.html' %}
+{% load static %}
+
+{% block title %}
+    Удаление: {{ object.title }}
+{% endblock %}
+
+{% block content %}
+<div class="features">
+    <div class="news-detail-card">
+        
+        <h1 class="news-title">{{ object.title }}</h1>
+
+        <p class="news-date">Дата публикации: {{ object.date|date:"d M Y H:i" }}</p>
+        
+        <div class="news-content">
+            <p>{{ object.full_text }}</p>
+        </div>
+
+        <div class="delete-container">
+            <form method="post" action="{% url 'news-delete' object.id %}">
+                {% csrf_token %}
+                <button type="submit" class="btn-delete">
+                    Удалить статью
+                </button>
+            </form>
+        </div>
+
+    </div>
+</div>
+{% endblock %}

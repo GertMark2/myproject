@@ -1,0 +1,45 @@
+{% extends 'main/layout.html'%}
+{% block title  %}
+ {{title}}
+{% endblock %}
+{% block content %}
+<div class="features">
+    <h1>{{ title }}</h1>
+
+    <p>
+        Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+        It has been the industry's standard dummy text since the 1500s.
+    </p>
+
+    <a href="{% url 'about' %}" class="btn btn-warning mt-4">
+        На страницу про нас
+    </a>
+
+    
+    <div class="about-cards">
+        <div class="about-card">
+            <h3>Кто мы</h3>
+            <p>
+                Мы команда, создающая современные и надёжные веб-решения
+                для бизнеса и личных проектов.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h3>Что делаем</h3>
+            <p>
+                Разрабатываем сайты, сервисы и системы,
+                ориентируясь на качество, скорость и удобство.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h3>Почему мы</h3>
+            <p>
+                Мы ценим ответственность, прозрачность
+                и долгосрочное сотрудничество с клиентами.
+            </p>
+        </div>
+    </div>
+</div>
+{% endblock %}
